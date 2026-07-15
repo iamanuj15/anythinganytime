@@ -1,0 +1,6 @@
+{
+  "name": "Anythinganytime",
+  "description": "A premium electronics shopping application with catalog, interactive product details, and shopping cart management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
